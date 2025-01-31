@@ -1,24 +1,9 @@
-This sentence introduces my wiki page.
+## Introduction
+The **A**ssay for **T**ransposase-**A**ccessible **C**hromatin using sequencing (**ATAC-seq**) detect the chromatin landscape that is associated with a specific cell-type, while it could compare this landscape between cell-types or alteration by perturbation or disease. Interestingly, ATAC-seq solely needs a relative small number of input cells or could even be performed on a single-cell level, while it does not require a priori knowledge of epigenetic marks (*e.g*., H3K4me3) or transcription factors (*e.g.*, STAT1). 
 
-[[_TOC_]]
-
-## My first heading
-
-First section content.
-
-## My second heading
-
-Second section content.
-
-
-
-## Table of Contents  
-[TOC]
-
-
-# 1. EN‐TEx ATAC‐seq data: downstream analyses
+## 1. EN‐TEx ATAC‐seq data: downstream analyses
 blablaba
 
 
-# 2. Distal regulatory activity
-blablab
+## 2. Distal regulatory activity
+blablaba

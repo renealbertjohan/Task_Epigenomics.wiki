@@ -1,4 +1,18 @@
-##### Table of Contents  
+This sentence introduces my wiki page.
+
+[[_TOC_]]
+
+## My first heading
+
+First section content.
+
+## My second heading
+
+Second section content.
+
+
+
+## Table of Contents  
 [TOC]
 
 
